@@ -43,7 +43,7 @@ der = { version = "0.8", features = ["heapless"] }
 tokio = { version = "1", features = ["macros", "rt"] }
 
 [build-dependencies]
-git2 = { version = "0.20", default-features = false }
+git2 = { version = "0.21", default-features = false }
 
 [features]
 default = []

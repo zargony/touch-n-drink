@@ -21,7 +21,7 @@ pedantic = "warn"
 
 [workspace.dependencies]
 chrono = { version = "0.4", default-features = false, features = ["alloc"] }
-const-hex = { version = "1.14", default-features = false }
+const-hex = { version = "1.20", default-features = false }
 derive_more = { version = "2.1", default-features = false }
 embassy-embedded-hal = "0.6"
 embassy-executor = "0.10"
@@ -41,8 +41,8 @@ rand_core = "0.10"
 reqwless = { version = "0.14", default-features = false, features = ["alloc", "embedded-tls"] }
 serde = { version = "1.0", default-features = false, features = ["alloc", "derive"] }
 serde_json = { version = "1.0", default-features = false, features = ["alloc"] }
-serde_with = { version = "3.17", default-features = false, features = ["alloc", "chrono", "macros"] }
-sha2 = { version = "0.10", default-features = false }
+serde_with = { version = "3.25", default-features = false, features = ["alloc", "chrono", "macros"] }
+sha2 = { version = "0.11", default-features = false }
 
 [profile.dev]
 # The default debug profile is too slow and too big, so always build with some optimization
