@@ -8,7 +8,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased](https://github.com/zargony/touch-n-drink)
 
-[Full Changelog](https://github.com/zargony/touch-n-drink/compare/firmware-2.0.4...HEAD)
+- Fixed buffer overflow error in OTA checks caused by large GitHub responses
+
+[Full Changelog](https://github.com/zargony/touch-n-drink/compare/firmware-2.0.5...HEAD)
 
 
 ## [2.0.5](https://github.com/zargony/touch-n-drink/releases/tag/firmware-2.0.5) - 2026-07-22

@@ -30,7 +30,7 @@ const FETCH_TIMEOUT: Duration = Duration::from_secs(180);
 
 /// Maximum size of response headers from server
 /// Unfortunately, github.com download responses contain large headers and need >4k :-(
-const MAX_RESPONSE_HEADER_SIZE: usize = 5120;
+const MAX_RESPONSE_HEADER_SIZE: usize = 8192;
 
 /// Maximum number of redirects to follow
 const MAX_REDIRECTS: usize = 5;
